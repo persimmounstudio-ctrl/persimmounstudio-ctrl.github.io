@@ -1,192 +1,160 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Persimmon Studio — Independent Games & Apps</title>
-  <meta name="description" content="Persimmon Studio is an independent London studio making clean, simple mobile games and apps — River Pilot and Luma Frame.">
-  <link rel="icon" href="assets/favicon.png">
-  <!-- Link preview (Facebook, WhatsApp, X, LinkedIn) -->
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Persimmon Studio">
-  <meta property="og:title" content="Persimmon Studio — Designed to be played.">
-  <meta property="og:description" content="Independent game & app studio in London. River Pilot and Luma Frame, coming soon to Google Play.">
-  <meta property="og:url" content="https://persimmonstudio.co.uk/">
-  <meta property="og:image" content="https://persimmonstudio.co.uk/assets/og-image.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Persimmon Studio — Designed to be played.">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="canonical" href="https://persimmonstudio.co.uk/">
-  <!-- /Link preview -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=4">
-  <link rel="stylesheet" href="motion.css?v=4">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Persimmon Studio</title>
+<meta name="description" content="Privacy Policy for River Pilot and other games and apps by Persimmon Studio.">
+<style>
+  :root { --bg:#000; --fg:#fff; --muted:#9a9a9a; --line:#222; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; background:var(--bg); color:var(--fg); }
+  body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; line-height:1.7; -webkit-font-smoothing:antialiased; }
+  a { color:var(--fg); text-underline-offset:3px; }
+  header { border-bottom:1px solid var(--line); }
+  .bar { max-width:820px; margin:0 auto; padding:22px 24px; display:flex; justify-content:space-between; align-items:center; }
+  .brand { text-decoration:none; letter-spacing:.02em; font-size:18px; }
+  .brand b { font-weight:800; } .brand span { font-weight:300; }
+  .lang { display:flex; gap:6px; }
+  .lang button { background:none; border:1px solid var(--line); color:var(--muted); padding:6px 12px; border-radius:20px; cursor:pointer; font-size:13px; }
+  .lang button.on { background:var(--fg); color:var(--bg); border-color:var(--fg); }
+  main { max-width:820px; margin:0 auto; padding:56px 24px 80px; }
+  .eyebrow { color:var(--muted); letter-spacing:.3em; font-size:12px; text-transform:uppercase; }
+  h1 { font-size:44px; line-height:1.1; margin:12px 0 8px; font-weight:800; }
+  .date { color:var(--muted); font-size:14px; margin-bottom:40px; }
+  h2 { font-size:20px; margin:44px 0 10px; font-weight:700; }
+  p, li { color:#d8d8d8; font-size:16px; }
+  ul { padding-inline-start:22px; }
+  .box { border:1px solid var(--line); border-radius:14px; padding:20px 22px; margin-top:16px; }
+  footer { border-top:1px solid var(--line); color:var(--muted); font-size:13px; }
+  footer .bar { justify-content:center; }
+  [lang="ar"] { direction:rtl; text-align:right; font-family: "Noto Kufi Arabic","Geeza Pro","Segoe UI",Tahoma,sans-serif; }
+  .hidden { display:none; }
+</style>
 </head>
 <body>
-<canvas id="pixels" aria-hidden="true"></canvas>
-
-<header class="site-header">
-  <div class="wrap nav">
-    <a class="brand" href="index.html"><img src="assets/mark-white.png" alt="Persimmon Studio"><span class="wordmark"><b>PER</b>SIMMON</span></a>
-    <ul class="nav-links">
-      <li><a href="index.html#apps">Apps</a></li>
-      <li><a href="index.html#studio">Studio</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
+<header>
+  <div class="bar">
+    <a class="brand" href="/"><b>PER</b><span>SIMMON</span> <span style="color:var(--muted);font-size:12px;letter-spacing:.3em">STUDIO</span></a>
+    <div class="lang">
+      <button id="btn-en" class="on" onclick="setLang('en')">EN</button>
+      <button id="btn-ar" onclick="setLang('ar')">عربي</button>
+    </div>
   </div>
 </header>
 
-<main>
-  <!-- ===== HERO ===== -->
-  <div class="hero-x">
-    <div class="wrap hero-grid">
-      <div>
-        <div class="mono"><span class="sq"></span><span data-scramble>PERSIMMON STUDIO // LONDON</span></div>
-        <h1 class="mega">
-          <span class="line"><span>Designed</span></span>
-          <span class="line outline"><span>to be played.</span></span>
-        </h1>
-        <p class="lead reveal d2">An independent studio making mobile games and apps with a graphic designer's eye — clean to look at, easy to use, fun to come back to.</p>
-        <div class="hero-actions reveal d3">
-          <a class="btn btn-white" href="#apps">See our apps</a>
-          <a class="btn btn-line" href="contact.html">Get in touch</a>
-        </div>
-        <div class="hero-apps reveal d3">
-          <a class="hero-app" href="river-pilot.html">
-            <span class="mini-icon"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" fill="#000"/><path d="M30 0 C48 22 22 45 40 66 S32 92 40 100 L62 100 C56 90 72 70 60 50 S66 18 58 0 Z" fill="#1c1c1e"/><path d="M50 24 L54 40 L74 50 L74 56 L54 52 L52 66 L60 72 L60 76 L50 73 L40 76 L40 72 L48 66 L46 52 L26 56 L26 50 L46 40 Z" fill="#fff"/></svg></span>
-            <span><b>River Pilot</b><small>Game · Android</small></span>
-          </a>
-          <a class="hero-app" href="luma-frame.html">
-            <span class="mini-icon"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><filter id="lf-glow-hero" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter></defs><rect width="100" height="100" fill="#000"/><rect x="24" y="20" width="52" height="60" rx="14" fill="none" stroke="#fff" stroke-width="9" filter="url(#lf-glow-hero)" opacity=".85"/><rect x="24" y="20" width="52" height="60" rx="14" fill="none" stroke="#fff" stroke-width="7"/></svg></span>
-            <span><b>Luma Frame</b><small>Camera · Android</small></span>
-          </a>
-        </div>
-      </div>
-      <div class="mark-stage" aria-hidden="true">
-        <div class="mark-ring"></div>
-        <img src="assets/mark-white.png" alt="">
-      </div>
-    </div>
-    <div class="scroll-hint wrap mono">SCROLL<span class="bar"></span></div>
+<!-- ================= ENGLISH ================= -->
+<main id="en" lang="en">
+  <div class="eyebrow">Persimmon Studio</div>
+  <h1>Privacy Policy</h1>
+  <div class="date">Effective date: 23 November 2026</div>
+
+  <p>This policy explains how Persimmon Studio ("we", "us") handles information in our games and apps, including <b>River Pilot</b> on Google Play and Facebook Instant Games. We keep things simple: we do not ask for your name, email, phone number or account, and we do not sell your personal data.</p>
+
+  <h2>1. Information we collect</h2>
+  <p>We do not collect personal information directly. Your game progress (coins, planes, upgrades, scores, settings and language) is stored <b>only on your device</b>.</p>
+  <p>Our games show ads through <b>Google AdMob</b>. To show and measure ads, Google may collect:</p>
+  <ul>
+    <li>Device identifiers, such as the advertising ID</li>
+    <li>Approximate location (based on IP address)</li>
+    <li>App interactions (for example, ad views and taps)</li>
+    <li>Diagnostics (crash and performance information)</li>
+  </ul>
+  <p>Google processes this data under its own privacy policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">how Google uses data from partner apps</a>.</p>
+
+  <h2>2. Advertising</h2>
+  <p>River Pilot is free and supported by optional rewarded ads (for example, watch an ad to get an extra life or double coins). Ads are never required to play.</p>
+
+  <h2>3. Your choices and consent</h2>
+  <p>If you are in the UK, the European Economic Area or Switzerland, we ask for your consent before ads use your data for personalisation. You can change your choice at any time from <b>Settings → Privacy</b> inside the game. You can also reset or delete your advertising ID in your phone's settings.</p>
+
+  <h2>4. Children</h2>
+  <p>Our games are not directed at children under 13, and we do not knowingly collect personal information from children.</p>
+
+  <h2>5. Sharing</h2>
+  <p>We do not sell or rent personal data. Data is shared only with Google (AdMob) as described above, and, if you play on Facebook, with Meta as needed to run the game on their platform.</p>
+
+  <h2>6. Security</h2>
+  <p>Data sent by the ad services is encrypted in transit.</p>
+
+  <h2>7. Data deletion</h2>
+  <div class="box">
+    <p style="margin-top:0">Your game progress is stored only on your device. To delete it, uninstall the game or clear the app's data in your phone settings.</p>
+    <p style="margin-bottom:0">If you play on Facebook, or want us to delete any data linked to you, email <a href="mailto:hello@persimmonstudio.co.uk">hello@persimmonstudio.co.uk</a> with the subject <b>"Delete my data"</b>. We will delete it within 30 days and confirm by email.</p>
   </div>
 
-  <!-- ===== MARQUEE ===== -->
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee-track">
-      <span>River Pilot <i></i></span><span class="o">Luma Frame <i></i></span><span>Games <i></i></span><span class="o">Apps <i></i></span><span>Design <i></i></span><span class="o">London <i></i></span>
-      <span>River Pilot <i></i></span><span class="o">Luma Frame <i></i></span><span>Games <i></i></span><span class="o">Apps <i></i></span><span>Design <i></i></span><span class="o">London <i></i></span>
-    </div>
-  </div>
+  <h2>8. Your rights</h2>
+  <p>Depending on where you live (for example, under UK GDPR), you may have the right to access, correct or delete your data, or to object to how it is used. Contact us and we will help.</p>
 
-  <!-- ===== APPS ===== -->
-  <section id="apps" style="border-top:0">
-    <div class="wrap">
-      <div class="shead reveal">
-        <div class="big-num">01</div>
-        <h2>Our <span class="thin">apps</span><br>&amp; games</h2>
-        <span class="mono">// what we're making right now</span>
-      </div>
-      <div class="apps">
+  <h2>9. Changes</h2>
+  <p>We may update this policy. The latest version will always be on this page with its effective date.</p>
 
-        <a class="app-card reveal d1" href="river-pilot.html">
-          <div class="case-no"><span>APP 001</span><span>GAME</span></div>
-          <div class="app-top">
-            <div class="app-icon">
-              <svg viewBox="0 0 100 100" aria-hidden="true">
-                <rect width="100" height="100" fill="#000"/>
-                <path d="M30 0 C48 22 22 45 40 66 S32 92 40 100 L62 100 C56 90 72 70 60 50 S66 18 58 0 Z" fill="#1c1c1e"/>
-                <path d="M50 24 L54 40 L74 50 L74 56 L54 52 L52 66 L60 72 L60 76 L50 73 L40 76 L40 72 L48 66 L46 52 L26 56 L26 50 L46 40 Z" fill="#fff"/>
-              </svg>
-            </div>
-            <div>
-              <h3 data-scramble>River Pilot</h3>
-              <div class="type">Arcade game · Android</div>
-            </div>
-          </div>
-          <p>Fly low over a winding river, dodge bridges and enemies, keep your fuel up and take down the bosses.</p>
-          <div class="app-foot"><span class="status">Closed testing</span><span class="arrow">View →</span></div>
-        </a>
-
-        <a class="app-card reveal d2" href="luma-frame.html">
-          <div class="case-no"><span>APP 002</span><span>CAMERA</span></div>
-          <div class="app-top">
-            <div class="app-icon">
-              <svg viewBox="0 0 100 100" aria-hidden="true">
-                <defs><filter id="lf-glow-home" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter></defs>
-                <rect width="100" height="100" fill="#000"/>
-                <rect x="24" y="20" width="52" height="60" rx="14" fill="none" stroke="#fff" stroke-width="9" filter="url(#lf-glow-home)" opacity=".85"/>
-                <rect x="24" y="20" width="52" height="60" rx="14" fill="none" stroke="#fff" stroke-width="7"/>
-              </svg>
-            </div>
-            <div>
-              <h3 data-scramble>Luma Frame</h3>
-              <div class="type">Camera app · Android</div>
-            </div>
-          </div>
-          <p>A selfie camera for dark places. Your screen glows around the viewfinder like a ring light — on stage, at gigs, anywhere.</p>
-          <div class="app-foot"><span class="status">Coming soon</span><span class="arrow">View →</span></div>
-        </a>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== STUDIO ===== -->
-  <section id="studio">
-    <div class="wrap">
-      <div class="shead reveal">
-        <div class="big-num">02</div>
-        <h2>The <span class="thin">studio</span></h2>
-        <span class="mono">// one designer, one developer — same person</span>
-      </div>
-      <p class="statement">Persimmon Studio is a one-person studio in London. Every screen is designed like a poster: <b>clear, balanced, and easy to love.</b></p>
-    </div>
-  </section>
-
-  <!-- ===== PROCESS ===== -->
-  <section>
-    <div class="wrap">
-      <div class="shead reveal">
-        <div class="big-num">03</div>
-        <h2>How we <span class="thin">work</span></h2>
-        <span class="mono">// from idea to Google Play</span>
-      </div>
-      <div class="steps">
-        <div class="step reveal"><span class="mono">01 / IDEA</span><h3>Sketch</h3><p>Every app starts with a simple idea and a lot of drawings.</p></div>
-        <div class="step reveal d1"><span class="mono">02 / DESIGN</span><h3>Design</h3><p>Clean screens, clear buttons, nothing extra.</p></div>
-        <div class="step reveal d2"><span class="mono">03 / BUILD</span><h3>Build</h3><p>Native Android, tested on real phones with real people.</p></div>
-        <div class="step reveal d3"><span class="mono">04 / SHIP</span><h3>Ship</h3><p>Released on Google Play, then improved with your feedback.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== CTA ===== -->
-  <section class="cta">
-    <div class="wrap reveal">
-      <div class="mono" data-scramble>// GOT AN IDEA OR FEEDBACK?</div>
-      <h2>Let's <span class="outline">talk</span>.</h2>
-      <a class="btn btn-white" href="contact.html">Contact the studio</a>
-    </div>
-  </section>
+  <h2>10. Contact</h2>
+  <p>Persimmon Studio — <a href="mailto:hello@persimmonstudio.co.uk">hello@persimmonstudio.co.uk</a></p>
 </main>
 
-<footer class="site-footer">
-  <div class="wrap foot">
-    <a class="brand" href="index.html"><img src="assets/mark-white.png" alt=""><span class="wordmark"><b>PER</b>SIMMON</span></a>
-    <nav>
-      <a href="river-pilot.html">River Pilot</a>
-      <a href="luma-frame.html">Luma Frame</a>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="contact.html">Contact</a>
-      <a class="social" href="https://www.facebook.com/persimmonstudiouk/" target="_blank" rel="noopener" aria-label="Persimmon Studio on Facebook"><span class="social-icon"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M13.4 21v-8.1h2.7l.4-3.2h-3.1V7.7c0-.9.3-1.5 1.6-1.5h1.6V3.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1v2.3H7.5v3.2h2.7V21h3.2z" fill="currentColor"/></svg></span>Facebook</a>
-    </nav>
-    <span>© 2026 Persimmon Studio · London</span>
-  </div>
-</footer>
+<!-- ================= ARABIC ================= -->
+<main id="ar" lang="ar" class="hidden">
+  <div class="eyebrow">Persimmon Studio</div>
+  <h1>سياسة الخصوصية</h1>
+  <div class="date">تاريخ السريان: ٢٣ تشرين الثاني ٢٠٢٦</div>
 
-<script src="main.js?v=4"></script>
+  <p>توضّح هذه السياسة كيف يتعامل استوديو Persimmon مع المعلومات في ألعابه وتطبيقاته، ومنها لعبة <b>طيّار النهر (River Pilot)</b> على Google Play وألعاب فيسبوك الفورية. لا نطلب اسمك أو بريدك الإلكتروني أو رقم هاتفك أو إنشاء حساب، ولا نبيع بياناتك الشخصية.</p>
+
+  <h2>١. المعلومات التي نجمعها</h2>
+  <p>لا نجمع معلومات شخصية بشكل مباشر. يُحفَظ تقدّمك في اللعبة (العملات والطائرات والتطويرات والنقاط والإعدادات واللغة) <b>على جهازك فقط</b>.</p>
+  <p>تعرض ألعابنا إعلانات عبر <b>Google AdMob</b>. ولعرض الإعلانات وقياسها، قد تجمع Google ما يلي:</p>
+  <ul>
+    <li>معرّفات الجهاز، مثل المعرّف الإعلاني</li>
+    <li>الموقع التقريبي (بناءً على عنوان IP)</li>
+    <li>التفاعل مع التطبيق (مثل مشاهدة الإعلانات والنقر عليها)</li>
+    <li>بيانات التشخيص (معلومات الأعطال والأداء)</li>
+  </ul>
+  <p>تعالج Google هذه البيانات وفق سياسة الخصوصية الخاصة بها: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</p>
+
+  <h2>٢. الإعلانات</h2>
+  <p>لعبة طيّار النهر مجانية، وتعتمد على إعلانات اختيارية بمكافأة (مثل مشاهدة إعلان للحصول على حياة إضافية أو مضاعفة العملات). ولا يُشترط مشاهدة أي إعلان للعب.</p>
+
+  <h2>٣. خياراتك وموافقتك</h2>
+  <p>إذا كنت في المملكة المتحدة أو المنطقة الاقتصادية الأوروبية أو سويسرا، نطلب موافقتك قبل استخدام بياناتك لتخصيص الإعلانات. ويمكنك تغيير اختيارك في أي وقت من <b>الإعدادات ← الخصوصية</b> داخل اللعبة، كما يمكنك إعادة ضبط المعرّف الإعلاني أو حذفه من إعدادات هاتفك.</p>
+
+  <h2>٤. الأطفال</h2>
+  <p>ألعابنا غير موجّهة للأطفال دون سن الثالثة عشرة، ولا نجمع عن علمٍ أي معلومات شخصية من الأطفال.</p>
+
+  <h2>٥. مشاركة البيانات</h2>
+  <p>لا نبيع البيانات الشخصية ولا نؤجّرها. تُشارَك البيانات فقط مع Google (AdMob) كما هو موضّح أعلاه، ومع Meta عند اللعب على فيسبوك بالقدر اللازم لتشغيل اللعبة على منصتها.</p>
+
+  <h2>٦. الأمان</h2>
+  <p>تُشفَّر البيانات التي ترسلها خدمات الإعلانات أثناء نقلها.</p>
+
+  <h2>٧. حذف البيانات</h2>
+  <div class="box">
+    <p style="margin-top:0">يُحفَظ تقدّمك في اللعبة على جهازك فقط، ولحذفه يمكنك إلغاء تثبيت اللعبة أو مسح بيانات التطبيق من إعدادات هاتفك.</p>
+    <p style="margin-bottom:0">إذا كنت تلعب على فيسبوك، أو أردت حذف أي بيانات مرتبطة بك، راسلنا على <a href="mailto:hello@persimmonstudio.co.uk">hello@persimmonstudio.co.uk</a> بعنوان <b>"Delete my data"</b>، وسنحذفها خلال ٣٠ يوماً ونؤكّد ذلك عبر البريد الإلكتروني.</p>
+  </div>
+
+  <h2>٨. حقوقك</h2>
+  <p>بحسب مكان إقامتك (مثل اللائحة العامة لحماية البيانات في المملكة المتحدة)، قد يحق لك الاطلاع على بياناتك أو تصحيحها أو حذفها أو الاعتراض على طريقة استخدامها. تواصل معنا وسنساعدك.</p>
+
+  <h2>٩. التعديلات</h2>
+  <p>قد نحدّث هذه السياسة، وستكون أحدث نسخة منها متاحة دائماً على هذه الصفحة مع تاريخ سريانها.</p>
+
+  <h2>١٠. التواصل</h2>
+  <p>Persimmon Studio — <a href="mailto:hello@persimmonstudio.co.uk">hello@persimmonstudio.co.uk</a></p>
+</main>
+
+<footer><div class="bar">© 2026 Persimmon Studio · Designed to be played.</div></footer>
+
+<script>
+  function setLang(l){
+    document.getElementById('en').classList.toggle('hidden', l!=='en');
+    document.getElementById('ar').classList.toggle('hidden', l!=='ar');
+    document.getElementById('btn-en').classList.toggle('on', l==='en');
+    document.getElementById('btn-ar').classList.toggle('on', l==='ar');
+    document.documentElement.lang = l;
+    try { history.replaceState(null,'', l==='ar' ? '#ar' : location.pathname); } catch(e){}
+  }
+  if (location.hash === '#ar' || (navigator.language||'').startsWith('ar')) setLang('ar');
+</script>
 </body>
 </html>
